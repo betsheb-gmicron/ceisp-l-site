@@ -105,7 +105,7 @@ a:hover{color:var(--coppertx)}
       <sc-for list="{{ stats }}" as="s" hint-placeholder-count="4">
         <div style="padding:24px 4px 0;display:flex;flex-direction:column-reverse;gap:6px">
           <dt style="font-size:14px;color:var(--ink2)">{{ s.label }}</dt>
-          <dd style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:clamp(44px,6vw,64px);font-weight:600;line-height:1;color:var(--accent);display:flex;align-items:baseline;gap:10px">{{ s.value }}<span style="font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:400;color:var(--ink2);letter-spacing:.04em">à confirmer</span></dd>
+          <dd style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:clamp(44px,6vw,64px);font-weight:600;line-height:1;color:var(--accent)">{{ s.value }}</dd>
         </div>
       </sc-for>
     </dl>
