@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" role="img" aria-label="Logo CEISP-L">
+  <title>CEISP-L - Centre d'Expertise et d'Innovations en Sante Publique du Lualaba</title>
+
+  <!-- ====== SYMBOLE HEXAGONE A GAUCHE ====== -->
+  <g transform="translate(10, 10)">
+    <path d="M 60 6
+             L 108 33
+             L 108 87
+             L 60 114
+             L 12 87
+             L 12 33 Z"
+          fill="#0A3D62"
+          stroke="#0A3D62"
+          stroke-linejoin="round"
+          stroke-width="4"/>
+    <path d="M 60 22
+             C 76 28 82 42 76 58
+             C 72 68 66 72 60 72
+             C 54 72 48 68 44 58
+             C 38 42 44 28 60 22 Z"
+          fill="#16A085"/>
+    <line x1="60" y1="28" x2="60" y2="68"
+          stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/>
+    <rect x="54" y="68" width="12" height="32" rx="2" fill="#FFFFFF"/>
+    <rect x="38" y="80" width="44" height="12" rx="2" fill="#FFFFFF"/>
+    <circle cx="60" cy="104" r="2.6" fill="#B87333"/>
+  </g>
+
+  <!-- ====== TEXTE A DROITE ====== -->
+  <g transform="translate(155, 0)">
+    <!-- Nom principal CEISP-L -->
+    <text x="0" y="60"
+          font-family="'Playfair Display', Georgia, serif"
+          font-weight="700"
+          font-size="48"
+          fill="#0A3D62"
+          letter-spacing="-0.5">CEISP-L</text>
+
+    <!-- Sous-titre institutionnel -->
+    <text x="0" y="86"
+          font-family="'Inter', 'Manrope', system-ui, sans-serif"
+          font-weight="500"
+          font-size="11"
+          letter-spacing="1.6"
+          fill="#4A5A68">CENTRE D'EXPERTISE ET D'INNOVATIONS EN SANTE PUBLIQUE DU LUALABA</text>
+
+    <!-- Ligne separation cuivre -->
+    <line x1="0" y1="100" x2="60" y2="100" stroke="#B87333" stroke-width="2.5"/>
+
+    <!-- Statut + baseline -->
+    <text x="0" y="122"
+          font-family="'Inter', 'Manrope', system-ui, sans-serif"
+          font-weight="700"
+          font-size="12"
+          letter-spacing="1.2"
+          fill="#0A3D62">ASBL</text>
+    <text x="38" y="122"
+          font-family="'Inter', 'Manrope', system-ui, sans-serif"
+          font-weight="500"
+          font-size="12"
+          fill="#4A5A68">· Lualaba · RDC    </text>
+    <text x="195" y="122"
+          font-family="'Inter', 'Manrope', system-ui, sans-serif"
+          font-style="italic"
+          font-size="12"
+          fill="#8F561F">Comprendre · Prevenir · Agir</text>
+  </g>
+</svg>
