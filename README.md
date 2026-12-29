@@ -31,7 +31,7 @@ URL publique : https://betsheb-gmicron.github.io/ceisp-l-site/
 
 ## Contact
 
-Prof Dr Adrien Malandji Kes, MPH, PhD  
+Prof Dr Adrien Malandj Kes, MPH, PhD  
 École de Santé Publique, Université de Kolwezi  
 Email : malandj.kes@unilu.ad.cd
 
